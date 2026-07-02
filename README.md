@@ -1,10 +1,6 @@
 # Cositas-
 Evaluación proyecto personal Rocío Valdivia
-Pude crear el diseño de todas las pantallas para Usuario, Categoria y Producto.
-
-Esta el crud completo de Usuario y Categoria, me faltaron algunas cosas en producto.
-
-Tuve unos problemas con la base de datos, no me aparece que se guardan los usuarios... Pero cuando los ingreso en la pagina me aparece en la tablita.
+La aplicación es un sistema llamado "Inventario de Cositas" que cuenta con 3 tablas... -Usuarios -Categorias -Productos Cada tabla tiene el CRUD, aunque me quedaron algunos detalles.
 
 Script
 
