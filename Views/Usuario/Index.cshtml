@@ -1,0 +1,62 @@
+﻿@model IEnumerable<Cosas.Models.Usuario>
+
+@{
+    ViewData["Title"] = "Usuarios";
+}
+
+<h2>Listado de Usuarios</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-success">
+        Registrar nuevo usuario
+    </a>
+</p>
+
+<table class="table table-striped table-bordered">
+
+    <thead>
+
+        <tr>
+            <th>Nombre Completo</th>
+            <th>Correo</th>
+            <th style="width:180px;">Acciones</th>
+        </tr>
+
+    </thead>
+
+    <tbody>
+
+        @foreach (var item in Model)
+        {
+            <tr>
+
+                <td>
+                    @item.nombre_completo
+                </td>
+
+                <td>
+                    @item.correo
+                </td>
+
+                <td>
+
+                    <a asp-action="Edit"
+                       asp-route-id="@item.id"
+                       class="btn btn-warning btn-sm">
+                        Editar
+                    </a>
+
+                    <a asp-action="Delete"
+                       asp-route-id="@item.id"
+                       class="btn btn-danger btn-sm">
+                        Eliminar
+                    </a>
+
+                </td>
+
+            </tr>
+        }
+
+    </tbody>
+
+</table>

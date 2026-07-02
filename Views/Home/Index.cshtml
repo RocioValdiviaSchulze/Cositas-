@@ -1,0 +1,57 @@
+﻿@{
+    ViewData["Title"] = "Inicio";
+}
+
+<div class="text-center mb-5">
+    <h1 class="display-4">Inventario de Cositas</h1>
+    <p class="lead">Sistema para administrar usuarios, categorías y productos.</p>
+</div>
+
+<div class="row">
+
+    <div class="col-md-4 mb-4">
+        <div class="card shadow h-100">
+            <div class="card-body text-center">
+                <h3>👤 Usuarios</h3>
+                <p>Administrar los usuarios registrados.</p>
+
+                <a asp-controller="Usuario"
+                   asp-action="Index"
+                   class="btn btn-primary">
+                    Ver Usuarios
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <div class="card shadow h-100">
+            <div class="card-body text-center">
+                <h3>📂 Categorías</h3>
+                <p>Administrar las categorías de productos.</p>
+
+                <a asp-controller="Categoria"
+                   asp-action="Index"
+                   class="btn btn-success">
+                    Ver Categorías
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <div class="card shadow h-100">
+            <div class="card-body text-center">
+                <h3>🧴 Productos</h3>
+                <p>Administrar el inventario de productos.</p>
+
+                <a asp-controller="Producto"
+                   asp-action="Index"
+                   class="btn btn-warning">
+                    Ver Productos
+                </a>
+            </div>
+        </div>
+    </div>
+
+</div>

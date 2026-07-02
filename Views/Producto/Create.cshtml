@@ -1,0 +1,86 @@
+﻿@model Cosas.Models.Producto
+
+@{
+    ViewData["Title"] = "Registrar Producto";
+}
+
+<h2>Registrar Producto</h2>
+
+<form asp-action="Create" method="post">
+
+    <div class="mb-3">
+        <label asp-for="nombre" class="form-label"></label>
+        <input asp-for="nombre" class="form-control" />
+        <span asp-validation-for="nombre" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="marca" class="form-label"></label>
+        <input asp-for="marca" class="form-control" />
+        <span asp-validation-for="marca" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="precio" class="form-label"></label>
+        <input asp-for="precio" class="form-control" />
+        <span asp-validation-for="precio" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="fecha_compra" class="form-label"></label>
+        <input asp-for="fecha_compra" type="date" class="form-control" />
+        <span asp-validation-for="fecha_compra" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="fecha_vencimiento" class="form-label"></label>
+        <input asp-for="fecha_vencimiento" type="date" class="form-control" />
+        <span asp-validation-for="fecha_vencimiento" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="cantidad" class="form-label"></label>
+        <input asp-for="cantidad" class="form-control" />
+        <span asp-validation-for="cantidad" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="estado" class="form-label"></label>
+        <input asp-for="estado" class="form-control" />
+        <span asp-validation-for="estado" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Usuario</label>
+        <select asp-for="usuarioId"
+                asp-items="ViewBag.usuarioId"
+                class="form-select">
+            <option value="">Seleccione un usuario</option>
+        </select>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Categoría</label>
+        <select asp-for="categoriaId"
+                asp-items="ViewBag.categoriaId"
+                class="form-select">
+            <option value="">Seleccione una categoría</option>
+        </select>
+    </div>
+
+    <button type="submit" class="btn btn-success">
+        Guardar
+    </button>
+
+    <a asp-action="Index" class="btn btn-secondary">
+        Volver
+    </a>
+
+</form>
+
+@section Scripts
+{
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

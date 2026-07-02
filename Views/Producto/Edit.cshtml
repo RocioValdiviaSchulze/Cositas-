@@ -1,0 +1,14 @@
+﻿@model Cosas.Models.Producto
+
+<h2>Editar Producto</h2>
+<form asp-action="Edit">
+    <input type="hidden" asp-for="id" />
+    <div><label>Nombre</label><input asp-for="nombre" /></div>
+    <div><label>Marca</label><input asp-for="marca" /></div>
+    <div><label>Precio</label><input asp-for="precio" /></div>
+    <div><label>Fecha Compra</label><input asp-for="fecha_compra" type="date" /></div>
+    <div><label>Fecha Vencimiento</label><input asp-for="fecha_vencimiento" type="date" /></div>
+    <div><label>Cantidad</label><input asp-for="cantidad" /></div>
+    <div><label>Estado</label><input asp-for="estado" /></div>
+    <button type="submit">Guardar</button>
+</form>
